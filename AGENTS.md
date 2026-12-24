@@ -39,7 +39,7 @@ Pushing to `main` runs the checks, builds and publishes (`.github/workflows/page
 
 ## How it works
 
-A lookahead clock schedules every hit on the audio clock, so the timing does not depend on how busy the page is. Swing and push are stored per step and per voice in milliseconds. The five voices are synthesised, and the same code renders the WAV.
+A lookahead clock schedules every hit on the audio clock, so the timing does not depend on how busy the page is. Push is stored per step and per voice in milliseconds, and swing is one setting for the whole groove. The five voices are synthesised, and the same code renders the WAV.
 
 ## Rules
 

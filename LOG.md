@@ -12,6 +12,13 @@ Copy this for a new entry:
     Next: anything left open.
 
 
+## 24 December 2026: a correction
+
+What: the README and `AGENTS.md` now say that push is per step and voice, and swing is one setting.
+Why: the old text said both were per step.
+Checked: `npm test` and `npm run build`.
+Next: nothing planned.
+
 ## 24 December 2026: live on GitHub Pages
 
 What: a public site at https://priyanshu-mishra.github.io/offbeat/, a workflow that runs the checks before every publish, a share image, a small header, `AGENTS.md` and this log. Files are now fetched relative to the page, so it works under `/offbeat/`.
